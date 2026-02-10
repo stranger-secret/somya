@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background: #fff0f5;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 20px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+    #no {
+      background: #eee;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Will you be my Valentine, Jassu Baby? 💝</h2>
+    <p>Choose wisely… 💗</p>
+
+    <button id="yes" onclick="yes()">Yes! 💕</button>
+    <button id="no" onmouseover="run()">No 💔</button>
+  </div>
+
+<script>
+  function yes() {
+    document.body.innerHTML =
+      "<h1 style='color:#d6336c;'>Yayyy! 💖<br>You said YES! 🥰</h1>";
+  }
+
+  function run() {
+    const no = document.getElementById("no");
+    no.style.left = Math.random()*300 + "px";
+    no.style.top = Math.random()*300 + "px";
+  }
+</script>
+</body>
+</html>
